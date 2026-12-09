@@ -1,6 +1,7 @@
 
 ## AI Voice-Cloning Scams in Denmark 
 **1. What is the scam?** 
+
 The scam is AI voice-cloning. It is a type of fraud where criminals use AI to copy another person 
 voice. They may pretend to be a family member, a manager or someone from a company. They 
 call people and make them believe they are speaking to someone they know. After gaining their 
@@ -27,6 +28,7 @@ longer enough to know who is calling. People should check unusual requests befor
 money or sharing personal information. The police also warn that banks and public authorities 
 will not ask people to transfer money to a "safe account" over the phone. 
 **2. Who and what is involved?** 
+
 Different people, organisations and technologies are involved in this type of scam. Everyone has 
 a different role. 
 First, there are the criminals. They choose a person to copy and try to find information about that 
