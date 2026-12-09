@@ -27,6 +27,7 @@ people feel scared, they may act without checking the information. Hearing a fam
 longer enough to know who is calling. People should check unusual requests before sending 
 money or sharing personal information. The police also warn that banks and public authorities 
 will not ask people to transfer money to a "safe account" over the phone. 
+
 **2. Who and what is involved?** 
 
 Different people, organisations and technologies are involved in this type of scam. Everyone has 
