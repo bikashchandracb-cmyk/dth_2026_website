@@ -1,5 +1,5 @@
 
-## AI Voice-Cloning Scams in Denmark 
+# AI Voice-Cloning Scams in Denmark 
 **1. What is the scam?** 
 
 The scam is AI voice-cloning. It is a type of fraud where criminals use AI to copy another person 
